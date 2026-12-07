@@ -1,0 +1,19 @@
+# kernel module build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+.*.cmd
+Module.symvers
+modules.order
+.tmp_versions/
+
+# userspace test binaries
+stages/*/edu_test
+stages/*/edu_test_fork
+stages/*/edu_test_fork2
+
+# guest images and installer ISOs (large, local only)
+images/
+iso/
